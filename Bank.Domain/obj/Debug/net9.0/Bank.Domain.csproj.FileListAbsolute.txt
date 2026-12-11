@@ -1,0 +1,11 @@
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.AssemblyInfoInputs.cache
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.AssemblyInfo.cs
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\bin\Debug\net9.0\Bank.Domain.deps.json
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\bin\Debug\net9.0\Bank.Domain.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\bin\Debug\net9.0\Bank.Domain.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\refint\Bank.Domain.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\Bank.Domain.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Domain\obj\Debug\net9.0\ref\Bank.Domain.dll

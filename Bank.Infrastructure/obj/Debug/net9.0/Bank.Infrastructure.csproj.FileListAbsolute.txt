@@ -1,0 +1,17 @@
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.deps.json
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Infrastructure.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Application.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Domain.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Domain.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\bin\Debug\net9.0\Bank.Application.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.AssemblyInfo.cs
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Inf.EBD0854A.Up2Date
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\refint\Bank.Infrastructure.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\Bank.Infrastructure.pdb
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Infrastructure\obj\Debug\net9.0\ref\Bank.Infrastructure.dll

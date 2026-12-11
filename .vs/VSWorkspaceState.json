@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Bank.Application",
+    "\\Bank.Application\\DTOs",
+    "\\Bank.Application\\DTOs\\Dashboard",
+    "\\Bank.Application\\DTOs\\Permissions",
+    "\\Bank.Application\\Interfaces",
+    "\\Bank.Application\\Interfaces\\Security",
+    "\\Bank.Application\\Services",
+    "\\Bank.Domain",
+    "\\Bank.Domain\\Enums"
+  ],
+  "SelectedNode": "\\Bank.Application\\Interfaces\\Security",
+  "PreviewInSolutionExplorer": false
+}
