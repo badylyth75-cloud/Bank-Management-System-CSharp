@@ -22,3 +22,4 @@ C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Presentatio
 C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Presentation\obj\Debug\net9.0-windows\Bank.Presentation.pdb
 C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Presentation\obj\Debug\net9.0-windows\Bank.Presentation.genruntimeconfig.cache
 C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Presentation\obj\Debug\net9.0-windows\ref\Bank.Presentation.dll
+C:\Users\ComputerWorld\source\repos\BankManagementSystem_CSharp\Bank.Presentation\obj\Debug\net9.0-windows\Bank.Presentation.sourcelink.json
