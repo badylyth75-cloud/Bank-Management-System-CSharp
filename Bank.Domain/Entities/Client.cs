@@ -17,7 +17,6 @@ namespace Bank.Domain.Entities
 		public DateTime? DeletedAt { get; set; }
 
 
-
 		public Person Person { get; set; } = null!;
 
 		public Account? Account { get; set; }

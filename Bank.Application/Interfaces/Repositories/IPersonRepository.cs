@@ -7,7 +7,7 @@ namespace Bank.Application.Interfaces.Repositories
     {
         Task<Person?> GetByIdAsync(int personId);
 
-        Task AddAsync(Person person);
+        Task<int> AddAsync(Person person);
 
         void Update(Person person);
     }

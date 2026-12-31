@@ -8,13 +8,11 @@ namespace Bank.Application.Interfaces.Repositories
     {
         Task<Client?> GetByIdAsync(int clientId);
 
-        Task<Client?> GetByPersonIdAsync(int personId);
-
         Task<IReadOnlyList<Client>> GetAllAsync();
 
         Task<int> CountActiveAsync();
 
-        Task AddAsync(Client client);
+        Task<int> AddAsync(Client client);
 
         void Update(Client client);
     }
